@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="vps-grid min-h-[90vh] flex flex-col items-center justify-center text-center px-4">
+    <div class="inline-flex items-center gap-2 bg-[#111] border border-[#222] px-3 py-1 rounded-full text-[9px] font-bold uppercase tracking-widest mb-10 text-gray-400">
+        <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+        Platform Status: All Systems Operational
+    </div>
+    <h1 class="text-6xl md:text-8xl font-bold mb-8 tracking-tighter leading-[0.85] max-w-5xl">
+        Deploy Python.<br/><span class="text-gray-700">The VPS Experience.</span>
+    </h1>
+    <p class="text-base md:text-lg text-gray-500 max-w-2xl mb-12 font-medium leading-relaxed">
+        Upload your ZIP. We handle extraction, auto-install modules, and manage the execution. 100% control with Start, Stop, and Purge commands.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center gap-4">
+        <a href="/register" class="btn-vps-primary px-12 py-4">BOOT UP FOR FREE</a>
+        <a href="/premium" class="btn-vps-secondary px-12 py-4">VIEW PRICING</a>
+    </div>
+
+    <!-- Stats/Features -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-[#111] border border-[#111] rounded-xl overflow-hidden mt-24 max-w-6xl w-full">
+        <div class="bg-black p-8 text-left">
+            <h3 class="text-[10px] font-black text-gray-700 uppercase tracking-widest mb-4">Core</h3>
+            <p class="text-lg font-bold">Auto-Dependency</p>
+            <p class="text-gray-500 text-sm mt-2 leading-relaxed">System automatically detects `requirements.txt` and installs modules via pip before runtime.</p>
+        </div>
+        <div class="bg-black p-8 text-left">
+            <h3 class="text-[10px] font-black text-gray-700 uppercase tracking-widest mb-4">Logic</h3>
+            <p class="text-lg font-bold">Smart Extraction</p>
+            <p class="text-gray-500 text-sm mt-2 leading-relaxed">Deploys full ZIP contents and locates `app.py`, `main.py`, or `index.py` as entry points.</p>
+        </div>
+        <div class="bg-black p-8 text-left">
+            <h3 class="text-[10px] font-black text-gray-700 uppercase tracking-widest mb-4">Security</h3>
+            <p class="text-lg font-bold">Process Isolation</p>
+            <p class="text-gray-500 text-sm mt-2 leading-relaxed">Each script runs in its own isolated environment with dedicated start/stop controls.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

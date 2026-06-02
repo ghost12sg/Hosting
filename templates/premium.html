@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="vps-grid min-h-[80vh] py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-bold tracking-tighter mb-4">Infrastructure Plans</h2>
+            <p class="text-gray-500 text-sm">Scale your Python deployments with enterprise-grade resources.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <!-- Free Plan -->
+            <div class="card-vps p-10 rounded-2xl border-[#222]">
+                <h3 class="text-xs font-bold mb-1 text-gray-700 uppercase tracking-widest">Operator</h3>
+                <div class="flex items-baseline gap-1 mb-8">
+                    <span class="text-5xl font-bold">$0</span>
+                    <span class="text-gray-700 text-sm font-bold uppercase tracking-widest">/ Month</span>
+                </div>
+                <ul class="space-y-4 mb-10 text-sm text-gray-400">
+                    <li class="flex items-center gap-3"><span class="w-1 h-1 bg-gray-700 rounded-full"></span> 3 ZIP Upload Limit</li>
+                    <li class="flex items-center gap-3"><span class="w-1 h-1 bg-gray-700 rounded-full"></span> Shared CPU Thread</li>
+                    <li class="flex items-center gap-3"><span class="w-1 h-1 bg-gray-700 rounded-full"></span> Standard Module Install</li>
+                    <li class="flex items-center gap-3"><span class="w-1 h-1 bg-gray-700 rounded-full"></span> Community Access</li>
+                </ul>
+                <button class="w-full btn-vps-secondary opacity-50 cursor-not-allowed" disabled>CURRENT ACTIVE</button>
+            </div>
+
+            <!-- Pro Plan -->
+            <div class="card-vps p-10 rounded-2xl border-white bg-[#050505] relative overflow-hidden">
+                <div class="absolute top-4 right-4 bg-white text-black text-[9px] font-black px-3 py-1 rounded uppercase tracking-tighter">RECOMMENDED</div>
+                <h3 class="text-xs font-bold mb-1 text-gray-500 uppercase tracking-widest">Enterprise</h3>
+                <div class="flex items-baseline gap-1 mb-8">
+                    <span class="text-5xl font-bold">$15</span>
+                    <span class="text-gray-500 text-sm font-bold uppercase tracking-widest">/ Month</span>
+                </div>
+                <ul class="space-y-4 mb-10 text-sm">
+                    <li class="flex items-center gap-3"><span class="w-1 h-1 bg-white rounded-full"></span> Unlimited ZIP Uploads</li>
+                    <li class="flex items-center gap-3"><span class="w-1 h-1 bg-white rounded-full"></span> Dedicated High-Power CPU</li>
+                    <li class="flex items-center gap-3"><span class="w-1 h-1 bg-white rounded-full"></span> 24/7 Persistent Runtime</li>
+                    <li class="flex items-center gap-3"><span class="w-1 h-1 bg-white rounded-full"></span> Direct Telegram Support</li>
+                    <li class="flex items-center gap-3"><span class="w-1 h-1 bg-white rounded-full"></span> Early Access to GPU Nodes</li>
+                </ul>
+                <a href="https://t.me/MUNNA_BHAI" target="_blank" class="block w-full text-center btn-vps-primary">PURGE TO PURCHASE</a>
+            </div>
+        </div>
+
+        <div class="mt-20 p-8 card-vps rounded-xl border-dashed border-[#222] text-center max-w-2xl mx-auto">
+            <p class="text-[10px] font-bold text-gray-700 uppercase tracking-widest mb-4 italic">Custom Deployment?</p>
+            <p class="text-sm text-gray-500 leading-relaxed mb-6">Need dedicated hardware or custom API limits for your Python fleet? Contact our engineering team directly.</p>
+            <a href="https://t.me/MUNNA_BHAI" class="text-white text-xs font-bold uppercase tracking-widest hover:underline">Contact Dev Team &rarr;</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

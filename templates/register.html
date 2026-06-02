@@ -1,0 +1,345 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-900 via-black to-gray-900 px-4 py-12">
+    <div class="max-w-md w-full">
+        <!-- Header Section with Animated Logo -->
+        <div class="text-center mb-12 animate-fade-in">
+            <div class="relative inline-flex items-center justify-center mb-6">
+                <div class="absolute inset-0 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-2xl blur-xl opacity-30 animate-pulse"></div>
+                <div class="relative w-20 h-20 bg-gradient-to-br from-gray-900 to-black border border-gray-800 rounded-2xl flex items-center justify-center shadow-2xl">
+                    <svg class="w-10 h-10 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/>
+                    </svg>
+                </div>
+            </div>
+            <h1 class="text-4xl font-bold bg-gradient-to-r from-white via-blue-100 to-white bg-clip-text text-transparent mb-3 tracking-tight">
+                Create Account
+            </h1>
+            <p class="text-gray-400 text-sm font-medium">
+                Join our platform and start deploying in seconds
+            </p>
+        </div>
+
+        <!-- Registration Card -->
+        <div class="relative group">
+            <!-- Glow Effect -->
+            <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 via-cyan-500 to-blue-600 rounded-2xl blur opacity-20 group-hover:opacity-30 transition duration-1000"></div>
+            
+            <div class="relative card-vps p-8 rounded-2xl border border-gray-800 bg-gradient-to-b from-gray-900/90 to-black/90 backdrop-blur-sm shadow-2xl">
+                <form method="POST" class="space-y-6">
+                    <!-- Username Field -->
+                    <div class="group/input">
+                        <div class="flex items-center justify-between mb-2">
+                            <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest ml-1">
+                                Username
+                            </label>
+                            <span class="text-[10px] text-blue-400 font-mono opacity-0 group-focus-within/input:opacity-100 transition-opacity">
+                                UNIQUE
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                <svg class="w-5 h-5 text-gray-500 group-focus-within/input:text-blue-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                                </svg>
+                            </div>
+                            <input type="text" 
+                                   name="username" 
+                                   class="w-full bg-gray-900/50 border border-gray-800 p-4 pl-12 rounded-xl focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 outline-none text-gray-200 transition-all duration-300 placeholder-gray-600 hover:border-gray-700"
+                                   placeholder="johndoe"
+                                   autocomplete="username"
+                                   required>
+                            <div class="absolute inset-y-0 right-0 pr-3 flex items-center">
+                                <div class="w-2 h-2 bg-green-500 rounded-full opacity-0 group-focus-within/input:opacity-100 transition-opacity"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Email Field -->
+                    <div class="group/input">
+                        <div class="flex items-center justify-between mb-2">
+                            <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest ml-1">
+                                Email Address
+                            </label>
+                            <span class="text-[10px] text-blue-400 font-mono opacity-0 group-focus-within/input:opacity-100 transition-opacity">
+                                VERIFY
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                <svg class="w-5 h-5 text-gray-500 group-focus-within/input:text-blue-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <input type="email" 
+                                   name="email" 
+                                   class="w-full bg-gray-900/50 border border-gray-800 p-4 pl-12 rounded-xl focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 outline-none text-gray-200 transition-all duration-300 placeholder-gray-600 hover:border-gray-700"
+                                   placeholder="john@example.com"
+                                   autocomplete="email"
+                                   required>
+                        </div>
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="group/input">
+                        <div class="flex items-center justify-between mb-2">
+                            <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest ml-1">
+                                Password
+                            </label>
+                            <div class="flex items-center gap-1">
+                                <div class="w-2 h-2 bg-red-500 rounded-full animate-pulse password-strength-low"></div>
+                                <div class="w-2 h-2 bg-yellow-500 rounded-full opacity-30 password-strength-medium"></div>
+                                <div class="w-2 h-2 bg-green-500 rounded-full opacity-30 password-strength-high"></div>
+                                <span class="text-[10px] text-gray-500 ml-1 password-strength-text">LOW</span>
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                <svg class="w-5 h-5 text-gray-500 group-focus-within/input:text-blue-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                                </svg>
+                            </div>
+                            <input type="password" 
+                                   name="password" 
+                                   id="password"
+                                   class="w-full bg-gray-900/50 border border-gray-800 p-4 pl-12 rounded-xl focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 outline-none text-gray-200 transition-all duration-300 placeholder-gray-600 hover:border-gray-700"
+                                   placeholder="••••••••"
+                                   autocomplete="new-password"
+                                   required
+                                   oninput="checkPasswordStrength(this.value)">
+                            <div class="absolute inset-y-0 right-0 pr-3 flex items-center">
+                                <button type="button" class="text-gray-500 hover:text-blue-400 transition-colors" onclick="togglePasswordVisibility()">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Password Strength Indicator -->
+                        <div class="mt-2">
+                            <div class="h-1 bg-gray-800 rounded-full overflow-hidden">
+                                <div id="password-strength-bar" class="h-full bg-red-500 w-1/4 transition-all duration-500"></div>
+                            </div>
+                            <div class="text-[10px] text-gray-500 mt-1 flex justify-between">
+                                <span>Weak</span>
+                                <span>Medium</span>
+                                <span>Strong</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Confirm Password Field -->
+                    <div class="group/input">
+                        <div class="flex items-center justify-between mb-2">
+                            <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest ml-1">
+                                Confirm Password
+                            </label>
+                            <span class="text-[10px] text-blue-400 font-mono opacity-0 group-focus-within/input:opacity-100 transition-opacity">
+                                MATCH
+                            </span>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                <svg class="w-5 h-5 text-gray-500 group-focus-within/input:text-blue-400 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                </svg>
+                            </div>
+                            <input type="password" 
+                                   name="confirm_password" 
+                                   id="confirm_password"
+                                   class="w-full bg-gray-900/50 border border-gray-800 p-4 pl-12 rounded-xl focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 outline-none text-gray-200 transition-all duration-300 placeholder-gray-600 hover:border-gray-700"
+                                   placeholder="••••••••"
+                                   autocomplete="new-password"
+                                   required>
+                        </div>
+                    </div>
+
+                    <!-- Terms Agreement -->
+                    <div class="flex items-start pt-2">
+                        <input type="checkbox" 
+                               id="terms"
+                               name="terms"
+                               class="mt-1 w-4 h-4 bg-gray-900 border border-gray-700 rounded checked:bg-blue-500 checked:border-blue-500 focus:ring-blue-500/20 focus:ring-2">
+                        <label for="terms" class="ml-3 text-sm text-gray-400">
+                            I agree to the 
+                            <a href="#" class="text-blue-400 hover:text-blue-300 underline transition-colors">Terms of Service</a> 
+                            and 
+                            <a href="#" class="text-blue-400 hover:text-blue-300 underline transition-colors">Privacy Policy</a>
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" 
+                            class="w-full bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white font-bold py-4 px-4 rounded-xl transition-all duration-300 transform hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-blue-500/20 hover:shadow-blue-500/30 group/btn mt-2">
+                        <span class="flex items-center justify-center gap-3">
+                            <span>CREATE ACCOUNT</span>
+                            <svg class="w-5 h-5 group-hover/btn:rotate-90 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+                            </svg>
+                        </span>
+                    </button>
+
+                    <!-- Security Badge -->
+                    <div class="flex items-center justify-center gap-2 pt-4">
+                        <svg class="w-4 h-4 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                        <span class="text-xs text-gray-500 font-medium">
+                            Your data is encrypted and secure
+                        </span>
+                    </div>
+                </form>
+
+                <!-- Divider -->
+                <div class="relative my-8">
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="w-full border-t border-gray-800"></div>
+                    </div>
+                    <div class="relative flex justify-center text-sm">
+                        <span class="px-4 bg-gray-900 text-gray-500 text-xs font-bold uppercase tracking-widest">
+                            Already have an account?
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Login Link -->
+                <div class="text-center">
+                    <a href="/login" 
+                       class="inline-flex items-center justify-center gap-3 w-full border-2 border-gray-800 hover:border-blue-500/30 text-gray-400 hover:text-blue-400 font-medium py-4 px-4 rounded-xl transition-all duration-300 group/link">
+                        <svg class="w-5 h-5 group-hover/link:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"/>
+                        </svg>
+                        <span>SIGN IN TO EXISTING ACCOUNT</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Footer -->
+        <div class="grid grid-cols-3 gap-4 mt-8">
+            <div class="text-center">
+                <div class="w-8 h-8 bg-gray-900 border border-gray-800 rounded-lg flex items-center justify-center mx-auto mb-2">
+                    <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                </div>
+                <p class="text-xs text-gray-400">Instant Setup</p>
+            </div>
+            <div class="text-center">
+                <div class="w-8 h-8 bg-gray-900 border border-gray-800 rounded-lg flex items-center justify-center mx-auto mb-2">
+                    <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                </div>
+                <p class="text-xs text-gray-400">Secure</p>
+            </div>
+            <div class="text-center">
+                <div class="w-8 h-8 bg-gray-900 border border-gray-800 rounded-lg flex items-center justify-center mx-auto mb-2">
+                    <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                </div>
+                <p class="text-xs text-gray-400">High Performance</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function checkPasswordStrength(password) {
+        const bar = document.getElementById('password-strength-bar');
+        const text = document.querySelector('.password-strength-text');
+        const lowDot = document.querySelector('.password-strength-low');
+        const mediumDot = document.querySelector('.password-strength-medium');
+        const highDot = document.querySelector('.password-strength-high');
+        
+        let strength = 0;
+        
+        // Length check
+        if (password.length >= 8) strength++;
+        if (password.length >= 12) strength++;
+        
+        // Complexity checks
+        if (/[A-Z]/.test(password)) strength++;
+        if (/[0-9]/.test(password)) strength++;
+        if (/[^A-Za-z0-9]/.test(password)) strength++;
+        
+        // Update strength indicator
+        if (password.length === 0) {
+            bar.style.width = '0%';
+            bar.style.backgroundColor = '#374151'; // gray-700
+            text.textContent = '';
+            lowDot.style.backgroundColor = '#374151';
+            mediumDot.style.backgroundColor = '#374151';
+            highDot.style.backgroundColor = '#374151';
+        } else if (strength <= 2) {
+            // Weak - Red
+            bar.style.width = '25%';
+            bar.style.backgroundColor = '#ef4444'; // red-500
+            text.textContent = 'LOW';
+            text.style.color = '#ef4444';
+            lowDot.style.backgroundColor = '#ef4444';
+            mediumDot.style.backgroundColor = '#374151';
+            highDot.style.backgroundColor = '#374151';
+            lowDot.style.opacity = '1';
+            mediumDot.style.opacity = '0.3';
+            highDot.style.opacity = '0.3';
+        } else if (strength <= 4) {
+            // Medium - Yellow
+            bar.style.width = '65%';
+            bar.style.backgroundColor = '#eab308'; // yellow-500
+            text.textContent = 'MEDIUM';
+            text.style.color = '#eab308';
+            lowDot.style.backgroundColor = '#eab308';
+            mediumDot.style.backgroundColor = '#eab308';
+            highDot.style.backgroundColor = '#374151';
+            lowDot.style.opacity = '1';
+            mediumDot.style.opacity = '1';
+            highDot.style.opacity = '0.3';
+        } else {
+            // Strong - Green
+            bar.style.width = '100%';
+            bar.style.backgroundColor = '#22c55e'; // green-500
+            text.textContent = 'STRONG';
+            text.style.color = '#22c55e';
+            lowDot.style.backgroundColor = '#22c55e';
+            mediumDot.style.backgroundColor = '#22c55e';
+            highDot.style.backgroundColor = '#22c55e';
+            lowDot.style.opacity = '1';
+            mediumDot.style.opacity = '1';
+            highDot.style.opacity = '1';
+        }
+    }
+
+    function togglePasswordVisibility() {
+        const passwordField = document.getElementById('password');
+        const confirmField = document.getElementById('confirm_password');
+        const type = passwordField.type === 'password' ? 'text' : 'password';
+        
+        passwordField.type = type;
+        confirmField.type = type;
+    }
+
+    // Initialize with empty state
+    document.addEventListener('DOMContentLoaded', function() {
+        checkPasswordStrength('');
+    });
+</script>
+
+<style>
+    @keyframes fade-in {
+        from { opacity: 0; transform: translateY(-10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+        animation: fade-in 0.6s ease-out;
+    }
+    
+    .password-strength-low,
+    .password-strength-medium,
+    .password-strength-high {
+        transition: all 0.3s ease;
+    }
+</style>
+{% endblock %}
